@@ -1,0 +1,3 @@
+The Hobbit,J.R.R. Tolkien,310,101,04
+Dune,Frank Herbert,412,102,1
+1984,George Orwell,328,103,0
